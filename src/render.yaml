@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: weather-cloud
+    env: docker
+    plan: free
+    envVars:
+      - key: OPENWEATHER_KEY
+        value: 682417d60e064c3643bf34e5008974e4
